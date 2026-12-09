@@ -79,4 +79,4 @@ nav .links{display:flex;flex-wrap:nowrap;white-space:nowrap}
 nav .links a{white-space:nowrap}
 @media(max-width:520px){nav .wrap{padding:0 12px}nav .links a{margin-left:10px;font-size:.85rem}nav .brand img{width:26px;height:26px}}
 
-.badge{display:block;margin-top:12px}.badge img{display:block;max-width:100%;height:auto}
+.cta{display:inline-grid;gap:12px;justify-items:stretch}.cta .btn{margin-top:6px;text-align:center}.feature .cta .badge img{display:block;width:100%;height:52px;object-fit:fill;border-radius:8px}
