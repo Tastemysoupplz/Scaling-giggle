@@ -79,4 +79,5 @@ nav .links{display:flex;flex-wrap:nowrap;white-space:nowrap}
 nav .links a{white-space:nowrap}
 @media(max-width:520px){nav .wrap{padding:0 12px}nav .links a{margin-left:10px;font-size:.85rem}nav .brand img{width:26px;height:26px}}
 
-.cta{display:inline-grid;gap:12px;justify-items:stretch}.cta .btn{margin-top:6px;text-align:center}.feature .cta .badge img{display:block;width:100%;height:52px;object-fit:fill;border-radius:8px}
+.cta{display:inline-grid;gap:12px;justify-items:stretch}.cta .btn{margin-top:6px;text-align:center}.feature .cta .badge img{display:block;width:100%;height:52px;aspect-ratio:auto;object-fit:fill;border-radius:8px}
+.card .cta{display:inline-grid;gap:10px;justify-items:stretch;align-self:flex-start;margin-top:12px}.card .cta .btn{margin-top:0;text-align:center}.card .cta .badge img{display:block;width:100%;height:44px;aspect-ratio:auto;object-fit:fill;border-radius:8px}
