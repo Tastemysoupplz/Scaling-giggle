@@ -75,13 +75,14 @@ section h2{font-size:2.4rem;margin-bottom:20px;color:var(--bone)}
 .page-intro{color:var(--ash);margin:12px 0 36px;max-width:56ch}
 .menu{list-style:none;margin:0;padding:0 0 64px;display:grid;gap:28px}
 .row{display:grid;grid-template-columns:minmax(0,340px) 1fr}
-.row img{height:100%;aspect-ratio:auto;border-bottom:0;border-right:3px solid var(--rim);min-height:170px}
+.row img{height:auto;aspect-ratio:1024/500;align-self:center;border-bottom:0}
 .row-body{padding:20px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:0}
 .row-body h2{font-size:2.2rem;margin:0 0 6px}
 .row-body p{color:var(--bone)}
 .row-body .cta{margin-top:auto;padding-top:6px}
 
 /* wikis */
+.page-title + .wiki-grid{margin-top:32px}
 .wiki-grid{list-style:none;margin:0;padding:0 0 64px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .wiki{position:relative;display:block;background:var(--skillet);border:3px solid var(--rim);box-shadow:6px 6px 0 var(--soot);color:var(--bone);text-decoration:none}
 .wiki img{display:block;width:100%;aspect-ratio:1024/500;object-fit:cover}
