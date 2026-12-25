@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Kindled Ages wiki</title>
+<meta name="claude:search" content="A player wiki for Kindled Ages, a colony sim for Android. Readers search or browse guides, technologies, buildings, items, weapons, armor, animals, traits, biomes, factions and trophies across nine ages from Stone to Digital. Painted river-teal look with the game's own sprites. Also called a game guide, game encyclopedia or fan wiki.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<style>
+@font-face{font-family:Title;src:url(title.woff2)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#08232b);--ink:light-dark(#12292f,#e9f3f1);--dim:light-dark(#4b636a,#a5bfc2);--line:light-dark(#cfdedd,#1f4650);--soft:light-dark(#e6f1ef,#0f333d);--link:light-dark(#0a6274,#86dbe4);--deep:#0c4150;--fire:#ffb638;--grass:light-dark(#9dbb68,#66874a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link)}h1,h2{font-family:Title,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance;font-variant-ligatures:none}h1{font-size:clamp(28px,6vw,48px);overflow-wrap:anywhere;hyphens:auto}h2{font-size:25px;margin:34px 0 12px}h3{font-size:19px;margin:0}
+p{max-width:68ch;margin:10px 0}img{max-width:100%;display:block}button,input,select{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+.w{max-width:1180px;margin:auto;padding-inline:16px}
+.sp{--z:44px;flex:none;width:var(--z);height:var(--z);border-radius:9px;background-color:var(--grass);background-repeat:no-repeat;display:inline-block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+.bar{display:flex;gap:12px;align-items:center;padding-block:9px}.bar>a{display:flex;gap:9px;align-items:center;color:#fff;text-decoration:none;font:20px/1 Title,Georgia,serif;flex:none}.bar img{width:38px;height:38px;border-radius:9px}
+.find{position:relative;flex:1;max-width:460px;margin-left:auto}.find input{width:100%;height:44px;border:0;border-radius:10px;padding:0 14px;background:#fff;color:#12292f}.find input::placeholder{color:#4b636a}
+.hits{position:absolute;right:0;top:50px;width:100%;min-width:min(330px,92vw);max-height:62vh;overflow:auto;background:var(--bg);color:var(--ink);border-radius:12px;box-shadow:0 10px 34px #0007;padding:6px}
+.hits a{display:flex;gap:10px;align-items:center;padding:6px 8px;min-height:48px;border-radius:8px;text-decoration:none;color:inherit}.hits a:hover,.hits a:focus{background:var(--soft)}.hits small,.tile small{color:var(--dim);display:block;font-size:14px;line-height:1.25}.hits p{margin:10px}
+nav{display:flex;overflow-x:auto;gap:2px;scrollbar-width:none}nav a{flex:none;color:#e2f2f2;text-decoration:none;padding:10px 11px;min-height:44px;font-weight:700}nav a[aria-current]{color:#12292f;background:var(--fire);border-radius:9px 9px 0 0}
+@media(max-width:480px){.bar>a span{display:none}}
+</style>
+<header class="top"><div class="w bar"><a href="#home" aria-label="Wiki home"><img src="icon.webp" alt=""><span>Kindled Ages</span></a>
+<div class="find" role="search"><input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off"><div class="hits" id="hits" hidden></div></div></div>
+<div class="w"><nav id="nav" aria-label="Sections"></nav></div></header>
+<style>
+.hero{background:var(--deep);color:#fff}.hero img{width:100%;height:auto;max-width:1180px;margin:auto}.hero .w{padding-block:20px 26px}.hero p{font-size:19px;margin:8px 0 0}
+.ages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.age{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:104px;padding:13px;border-radius:12px;color:#fff;text-decoration:none;font-size:clamp(17px,4.3vw,30px);line-height:1.1}.age small{font:500 15px/1.2 "Alegreya Sans",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 14px}.tile{display:flex;gap:11px;align-items:center;padding:6px 0;min-height:56px;text-decoration:none;color:inherit;font-weight:700;line-height:1.2}.tile:hover{color:var(--link)}.tile small{font-weight:400}
+.guides{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:8px 22px}.guides .sp{--z:60px}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px}.grid.guides,.grid.wide{grid-template-columns:minmax(0,1fr)}.grid .sp{--z:38px}.guides .sp{--z:56px}}
+.crumb{font-size:15px;color:var(--dim);padding-top:18px}.head{display:flex;gap:16px;align-items:center;margin:12px 0 6px}.head .sp{--z:96px;border-radius:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px 18px;background:var(--soft);border-radius:14px;padding:15px 17px;margin:16px 0}.facts dt{color:var(--dim);font-size:15px}.facts dd{margin:0;font-weight:800;font-size:20px;line-height:1.2}.facts dd a{font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;gap:8px;align-items:center;background:var(--soft);border-radius:10px;padding:5px 12px 5px 6px;min-height:44px;text-decoration:none;color:inherit;font-weight:700}.chip:not(:has(.sp)){padding-left:12px}.chip .sp{--z:34px}
+.rec{border-top:1px solid var(--line);padding:12px 0}.rec p{margin:0 0 8px;color:var(--dim)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.tools button,.tools select{min-height:44px;border:0;border-radius:10px;padding:0 15px;background:var(--soft);font-weight:700;cursor:pointer}.tools [aria-pressed=true]{background:var(--deep);color:#fff}
+table{border-collapse:collapse;width:100%;max-width:820px;margin:12px 0}td,th{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}thead th{color:var(--dim);font-weight:700}td:first-child{font-weight:700}
+.arms{max-width:none}.arms td{vertical-align:middle}.arms .sp{--z:40px}.arms a{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none}.arms small{display:block;font-weight:400;color:var(--dim);font-size:14px}.arms th button{background:none;border:0;padding:8px 0;font-weight:700;min-height:44px;cursor:pointer;color:var(--link);text-align:left}
+.scene{border-radius:14px;width:100%;height:auto;max-width:720px;margin:10px 0}.art li{margin:7px 0;max-width:66ch}.art ul{padding-left:20px;margin:10px 0}
+.rows a.tile{border-bottom:1px solid var(--line);padding:10px 0}main{min-height:70vh;padding-bottom:44px}footer{background:var(--deep);color:#e2f2f2;padding:22px 0 28px}footer p{margin:0 0 6px}footer a{color:#fff}
+@media(max-width:600px){table{font-size:15px}td,th{padding-right:8px}.arms .sp{--z:34px}.head .sp{--z:76px}}
+</style>
+<div id="hero"></div><main class="w" id="main" tabindex="-1"><p>Loading the wiki…</p></main>
+<footer><div class="w"><p>Stats come straight from the game files, version 1.0 (build 34).</p><p><a href="#random">Open a random page</a></p></div></footer>
+<script src="guides.js"></script>
+<script>{
+const $=s=>document.querySelector(s),h=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),slug=s=>s.replace(/_/g,'-');
+const AGES=['Stone','Bronze','Iron','Medieval','Pre-modern','Industrial','Nuclear','Space','Digital'],AF=['stone','bronze','iron','medieval','premodern','industrial','nuclear','space','digital'],
+AC=['#55585f','#8d571c','#3f5688','#6b3f8f','#a03c28','#5f5236','#2f6e2c','#28519e','#0c6b75'],
+GATE=[,'bronze_working','iron_smelting','feudal_order','gunpowder','steam_power','atomic_theory','space_program','networking'],
+INTRO=['Sticks, stones and a campfire. Hunt, forage, put a roof up and survive the first winter.','Copper and tin make bronze. Wheat, real tools and the first forge.','Bloomeries roar. Iron weapons, bathhouses, greenhouses and carts.','Castles, steel, guilds and livestock. The Kingdom of Varn takes notice of you.','Gunpowder changes every fight. Cannons, books, coffee and ships.','Coal and steam run everything. Factories, railways and gatling guns.','Oil, reactors and research labs. Varn splits in two, and somebody builds a bomb.','Rockets, satellites, helicopters and a race to the moon.','AI, drones and titanium. All four victories open here.'];
+const SH={item:['items.webp',16,14],building:['buildings.webp',16,11],animal:['animals.webp',16,2],trophy:['trophies.webp',16,4],misc:['misc.webp',16,1]},MISC=Object.fromEntries('locomotive rocket ship victory forest plains hills desert coast swamp jungle savanna tundra mountains'.split(' ').map((k,i)=>[k,i]));
+const CAT={building:['buildings','Buildings'],item:['items','Items'],tech:['tech','Technologies'],animal:['animals','Animals'],crop:['crops','Crops'],trait:['traits','Traits'],biome:['biomes','Biomes'],faction:['factions','Factions'],trophy:['trophies','Trophies'],guide:['guides','Guides'],age:['ages','Ages']};
+const NAV=[['guides','Guides'],['ages','Ages'],['buildings','Buildings'],['items','Items'],['weapons','Weapons'],['armor','Armor'],['tech','Technologies'],['animals','Animals'],['crops','Crops'],['traits','Traits'],['biomes','Biomes'],['factions','Factions'],['trophies','Trophies']];
+let DB=[],by={},names={},rec=[];
+const get=(t,id)=>by[t+':'+id],of=t=>DB.filter(e=>e.t===t),url=e=>'#'+e.t+'-'+slug(e.id);
+const cell=(sheet,i)=>{const[f,c,r]=SH[sheet];return`background-image:url(${f});background-size:${c*100}% ${r*100}%;background-position:${(i%c)/(c-1)*100}% ${r>1?Math.floor(i/c)/(r-1)*100:0}%`};
+const pic=e=>{if(!e)return'';
+ if(e.t==='guide'){const[t,id]=e.art;return t==='misc'?`<span class="sp" style="${cell('misc',MISC[id])}"></span>`:pic(get(t,id))}
+ if(e.t==='crop')return pic(get('item',e.item));
+ if(e.t==='biome')return`<span class="sp" style="${cell('misc',MISC[e.id])};background-color:${h(e.col)}"></span>`;
+ if(e.s!=null)return`<span class="sp" style="${cell(e.t,e.s)}"></span>`;
+ if(e.col)return`<span class="sp" style="background:${h(e.col)}"></span>`;
+ if(e.t==='tech'){const u=unlocks(e.id)[0];return u&&u.s!=null?pic(u):`<span class="sp" style="background:${AC[e.a]}"></span>`}return''};
+const chip=(e,x='')=>e?`<a class="chip" href="${url(e)}">${pic(e)}<span>${x?h(x)+' ':''}${h(e.n)}</span></a>`:'';
+const ANY={veg:'Vegetables',meat:'Meat',corpse:'Carcass'};
+const ing=o=>Object.entries(o).map(([k,n])=>ANY[k]?`<span class="chip">${n} ${ANY[k]}</span>`:chip(get('item',k),n)).join('');
+const sec=(t,b)=>b?`<h2>${t}</h2>${b}`:'',chips=a=>a.length?`<div class="chips">${a.map(e=>chip(e)).join('')}</div>`:'';
+const tile=(e,sub)=>`<a class="tile" href="${url(e)}">${pic(e)}<span>${h(e.n)}${sub?`<small>${h(sub)}</small>`:''}</span></a>`;
+const uniq=a=>[...new Set(a)];
+const unlocks=id=>uniq([...of('building').filter(e=>e.tech===id&&e.g!=='Not buildable'),...rec.filter(r=>r.tech===id).flatMap(r=>Object.keys(r.out).map(k=>get('item',k))),...of('crop').filter(e=>e.tech===id)]);
+const facts=a=>`<dl class="facts">${a.filter(x=>x&&x[1]!=null&&x[1]!=='').map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+const link=(e,t)=>e?`<a href="${url(e)}">${h(t||e.n)}</a>`:'',cap=s=>s[0].toUpperCase()+s.slice(1);
+const age=e=>`<a href="#age-${AF[e.a]}">${AGES[e.a]}</a>`;
+const days=n=>n>=1000?'Forever':n+(n===1?' day':' days');
+const recipe=r=>`<div class="rec"><p>${[...r.at.map(a=>link(get('building',a)))].join(' or ')}${r.min?` · ${cap(h(r.sk))} ${r.min}`:''}${r.tech?` · needs ${link(get('tech',r.tech))}`:''}</p><div class="chips">${ing(r.ing)||'<span class="chip">No materials</span>'}<span class="chip">makes ${Object.entries(r.out).map(([k,n])=>n+' '+h(get('item',k).n)).join(', ')}</span></div></div>`;
+// mini markup for guides
+const inl=s=>h(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[\[(.+?)(?:\|(.+?))?\]\]/g,(m,a,b)=>{const k=a.replace(/&#39;/g,"'").toLowerCase(),e=names[k];const t=b||a.replace(/^\w+:/,'');return e?`<a href="${typeof e==='string'?e:url(e)}">${t}</a>`:t});
+const mark=b=>{let o='',li=[],tb=[];const fl=()=>{if(li.length){o+=`<ul>${li.map(x=>`<li>${inl(x)}</li>`).join('')}</ul>`;li=[]}if(tb.length){const r=tb.map(x=>x.replace(/\[\[[^\]]*\]\]/g,m=>m.replace('|','\u0001')).split('|').slice(1,-1).map(c=>inl(c.replace('\u0001','|').trim())));o+=`<table><thead><tr>${r[0].map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${r.slice(1).map(x=>`<tr>${x.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;tb=[]}};
+ for(const l of b.trim().split('\n')){if(l.startsWith('- ')){if(tb.length)fl();li.push(l.slice(2));continue}if(l.startsWith('|')){if(li.length)fl();tb.push(l);continue}fl();if(!l.trim())continue;
+ if(l.startsWith('## '))o+=`<h2>${inl(l.slice(3))}</h2>`;else if(l[0]==='!')o+=`<img class="scene" src="${l.slice(1)}.webp" alt="" loading="lazy" width="720" height="405">`;else o+=`<p>${inl(l)}</p>`}fl();return o};
+const head=(e,crumb,sub)=>`<p class="crumb"><a href="#home">Wiki</a> › <a href="#${crumb[0]}">${crumb[1]}</a></p><div class="head">${pic(e)}<div><h1>${h(e.n)}</h1>${sub?`<p>${sub}</p>`:''}</div></div>`;
+const V={
+item(e){const mk=rec.filter(r=>r.out[e.id]),us=uniq(rec.filter(r=>r.ing[e.id]).flatMap(r=>Object.keys(r.out))).map(k=>get('item',k)),bl=of('building').filter(b=>b.cost&&b.cost[e.id]),fs=of('faction').filter(f=>f.goods&&f.goods.includes(e.id)),cr=of('crop').filter(c=>c.item===e.id),w=e.wpn,a=e.arm;
+return head(e,w?['weapons','Weapons']:a?['armor','Armor']:CAT.item,h(e.g)+' · '+age(e)+' Age')+(e.d?`<p>${h(e.d)}</p>`:'')+
+facts([w&&['Damage',w.dmg],w&&['Attack against armor',w.atk],w&&['Reach',w.r?w.rng+' tiles':'Close'],w&&['Speed',w.pace],w&&w.mag&&['Shots before reload',w.mag],w&&w.blast&&['Blast radius',w.blast+' tiles'],a&&['Armor',a.def_||'None'],a&&['Worn on',a.slot],a&&a.warm&&['Warmth','Keeps you warm'],e.food&&['Food value',e.food],e.shelf&&['Keeps for',days(e.shelf)],['Trade value',e.val],['Weight',e.w+' kg'],['Stack',e.stack]])+
+(w&&w.flame?'<p>Sets things on fire.</p>':'')+(w&&w.homing?'<p>Homes in on its target.</p>':'')+(w&&w.slow?'<p>Heavy: slows down whoever carries it.</p>':'')+(e.raw?'<p>Can be eaten raw, though nobody enjoys it.</p>':'')+(e.fodder?'<p>Livestock eat this from a feeding trough.</p>':'')+
+sec('Where to get it',(e.src?`<p>${h(e.src)}</p>`:'')+mk.map(recipe).join('')+(cr.length?chips(cr):''))+sec('Used to make',chips(us))+sec('Used to build',chips(bl))+sec('Sold by',chips(fs))},
+building(e){const mk=uniq(rec.filter(r=>r.at.includes(e.id)).flatMap(r=>Object.keys(r.out))).map(k=>get('item',k)),many=e.size!=='1x1';
+return head(e,CAT.building,h(e.g)+' · '+age(e)+' Age')+(e.d?`<p>${h(e.d)}</p>`:'')+facts([['Size',e.size+' tiles'],['Health'+(many?' per tile':''),e.hp],e.min&&['Construction skill',e.min],['Burns',e.fire?'Yes':'No'],e.use&&['Power needed',e.use],e.make&&['Power made',e.make],e.tech&&['Unlocked by',link(get('tech',e.tech))]])+
+(e.g==='Not buildable'?'<p>You can’t build this one. You’ll come across it out in the world.</p>':sec('Total cost',e.cost?`<div class="chips">${ing(e.cost)}</div>`:'<p>Free.</p>'))+sec('Made here',chips(mk))},
+tech(e){const nx=of('tech').filter(t=>(t.req||[]).includes(e.id));return head(e,CAT.tech,age(e)+' Age')+`<p>${h(e.d)}</p>`+facts([['Research points',e.cost.toLocaleString('en-US')],['Research skill',e.min||'Any'],e.labs&&['Research labs',e.labs]])+sec('Research first',chips((e.req||[]).map(r=>get('tech',r))))+sec('Unlocks',chips(unlocks(e.id)))+sec('Leads to',chips(nx))},
+animal(e){return head(e,CAT.animal,h(e.g))+facts([['Health',e.hp],['Bite',e.dmg||'None'],['Meat',e.meat],['Hide',e.hide||'None'],['Grown after',days(e.adult)],['Young at once',e.litter[0]===e.litter[1]?e.litter[0]:e.litter.join(' to ')]])+(e.beh?`<div class="art"><ul>${e.beh.map(b=>`<li>${h(b)}</li>`).join('')}</ul></div>`:'')+(e.passing?'<p>Only passes through now and then.</p>':'')+sec('Gives',e.prod?chips([get('item',e.prod)]):'')+sec('Butchering bonus',e.drops?`<div class="chips">${ing(e.drops)}</div>`:'')+sec('Lives in',chips((e.biomes||[]).map(b=>get('biome',b))))+(e.g==='Livestock'?`<p>See ${inl('[[Taming, livestock and dogs]]')}.</p>`:'')},
+crop(e){const i=get('item',e.item),s=Math.min(...of('crop').map(c=>c.grow)),r=e.grow/s;return head(e,CAT.crop,e.biomes?'Special crop':'Field crop')+facts([['Yield per plant',e.y],['Farming skill',e.min||'Any'],['Growing time',r<1.5?'Quick':r<2.1?'Average':'Slow'],e.tech&&['Unlocked by',link(get('tech',e.tech))]])+(e.wet?'<p>Needs wet ground.</p>':'')+sec('Grows only in',chips((e.biomes||[]).map(b=>get('biome',b))))+sec('Gives',chips([i]))},
+trait(e){return head(e,CAT.trait,e.g==='Flaws'?'Flaw':e.g+' trait')+`<p>${h(e.d)}</p>`+(e.earned?'<p>Nobody is born with this one. It has to be earned.</p>':'')+(TR[e.id]?`<p>${h(TR[e.id])}</p>`:'')+sec('Never found with',chips((e.anti||[]).map(t=>get('trait',t))))},
+biome(e){const l=(v,a,b)=>v<a?'Low':v<b?'Medium':'High';return head(e,CAT.biome,e.hard?'Hard start':'')+(e.d?`<p>${h(cap(e.d))}</p>`:'')+facts([['Soil',e.fert<.7?'Poor':e.fert<1.1?'Fair':'Rich'],['Trees',l(e.trees,.045,.15)],['Rock',l(e.rock,.09,.25)],['Caravan travel',e.travel<1.2?'Easy':e.travel<1.6?'Slower':'Hard going']])+(e.temp?sec('Average temperature',`<table><tbody>${['Spring','Summer','Autumn','Winter'].map((s,i)=>`<tr><td>${s}</td><td>${e.temp[i]} °F</td></tr>`).join('')}</tbody></table>`):'')+sec('Wildlife',chips((e.animals||[]).map(a=>get('animal',a))))+sec('Special crops',chips(of('crop').filter(c=>(c.biomes||[]).includes(e.id))))},
+faction(e){return head(e,CAT.faction,'')+`<p>${h(FACTION_TEXT[e.id])}</p>`+facts([['Starts out',e.start],['Technology',e.tech],['Appears',e.large?'Large worlds only':e.a?`<a href="#age-${AF[e.a]}">${AGES[e.a]} Age</a>`:'From the start'],['Raids you',e.peace?'No':'It can']])+sec('Goods they trade',chips((e.goods||[]).map(g=>get('item',g))))},
+trophy(e){return head(e,CAT.trophy,'Trophy')+`<p>${h(e.d)}</p><p>Trophies carry over between colonies, and unlock on Google Play Games when you’re signed in.</p>`},
+guide(e){return head(e,CAT.guide,h(e.d))+`<div class="art">${mark(e.b)}</div>`}};
+const TR={hard_worker:'Works faster at everything.',lazy:'Works slower at everything.',fast_learner:'Gains skill much faster.',slow_learner:'Gains skill slower.',glutton:'Gets hungry sooner, but enjoys meals more.',optimist:'Always a bit happier.',pessimist:'Always a bit unhappier.',tough:'Takes less harm.',delicate:'Takes more harm.',brawler:'Hits harder in melee.',bloodlust:'Hits harder in melee and enjoys fights.',green_thumb:'Better at farming.',stonemason:'Better at mining and construction.',lumberjack:'Better at chopping wood.',bookworm:'Better at research.',iron_willed:'Much harder to break.',nervous:'Breaks more easily.',insomniac:'Gets less out of sleep.',sound_sleeper:'Rests faster.',charming:'Better with people, and lifts the mood of those nearby.',abrasive:'Worse with people, and sours the mood of those nearby.',loner:'Happier alone, unhappy in a crowd.',gossip:'Happier with company.',loyal:'Happier around friends, and mourns them harder.',sharpshooter:'More accurate with ranged weapons.',berserker:'Hits much harder when badly hurt, and may go berserk.',steady_nerves:'Harder to break.',tactician:'Helps nearby allies aim.',pacifist:'Won’t hunt, runs from fights and hates being made to attack.',artisan:'Better at crafting and smithing.',quick_cook:'Better at cooking.',beast_friend:'Better with animals. Wild ones are less likely to attack.',healers_touch:'Tends wounds faster and better.',packrat:'Carries more per trip.',tireless:'Needs less sleep, but is always a little restless.',pyromaniac:'Happier near fire. May light one during a breakdown.',kleptomaniac:'May steal during a breakdown.',night_owl:'Works faster at night and slower in the morning.',early_bird:'Works faster in the morning and slower at night.',squeamish:'Upset by blood and bodies, and won’t hunt.',picky_eater:'Loves meals and hates raw food.',anxious:'Breaks more easily, and worries during raids.',clumsy:'Works a bit slower and trips now and then.',moonwalker:'Happier for life after walking on the moon.'};
+const F={};// filters kept while browsing
+const pick=(id,opts)=>`<div class="tools" data-f="${id}">${opts.map(o=>`<button aria-pressed="${(F[id]||opts[0])===o}">${h(o)}</button>`).join('')}</div>`;
+const agesel=id=>`<div class="tools"><select id="ag-${id}" data-a="${id}" aria-label="Age"><option value="">Every age</option>${AGES.map((a,i)=>`<option value="${i}"${F['a'+id]===String(i)?' selected':''}>${a} Age</option>`).join('')}</select></div>`;
+const title=(t,p)=>`<p class="crumb"><a href="#home">Wiki</a></p><div class="head"><div><h1>${t}</h1><p>${p}</p></div></div>`;
+const groups=(list,key,sub,cls='')=>{const gs=uniq(list.map(key));return gs.map(g=>`<h2>${h(g)}</h2><div class="grid ${cls}">${list.filter(e=>key(e)===g).map(e=>tile(e,sub(e))).join('')}</div>`).join('')};
+const browse=(t,intro)=>{const id=CAT[t][0],all=of(t),gs=['All',...uniq(all.map(e=>e.g)).sort((x,y)=>(x==='Not buildable')-(y==='Not buildable'))],g=F[id]||'All',a=F['a'+id]||'';const l=all.filter(e=>(g==='All'||e.g===g)&&(a===''||e.a==a)).sort((x,y)=>x.a-y.a);
+return title(CAT[t][1],intro)+pick(id,gs)+agesel(id)+(l.length?(a===''?groups(l,e=>AGES[e.a]+' Age',e=>e.g):groups(l,e=>e.g,()=>'')):'<p>Nothing matches. Try another age or group.</p>')};
+const arms=(id,list,cols,opts,test)=>{const o=F[id]||opts[0],s=F['s'+id]||[1,-1],l=list.filter(e=>test(e,o)).sort((a,b)=>{const x=cols[s[0]][1](a),y=cols[s[0]][1](b);return(typeof x==='string'?x.localeCompare(y):x-y)*s[1]||a.a-b.a});
+return pick(id,opts)+`<table class="arms"><thead><tr>${cols.map((c,i)=>`<th aria-sort="${s[0]===i?(s[1]>0?'ascending':'descending'):'none'}"><button data-s="${id}:${i}">${c[0]}${s[0]===i?(s[1]>0?' ↑':' ↓'):''}</button></th>`).join('')}</tr></thead><tbody>${l.map(e=>`<tr>${cols.map((c,i)=>i?`<td>${h(c[2]?c[2](e):c[1](e))}</td>`:`<td><a href="${url(e)}">${pic(e)}<span>${h(e.n)}<small>${AGES[e.a]}</small></span></a></td>`).join('')}</tr>`).join('')}</tbody></table>`};
+const ageCard=(n,i)=>`<a class="age" href="#age-${AF[i]}" style="background:${AC[i]};font-family:'${AF[i]}',Title,serif">${n}<small>${of('tech').filter(t=>t.a===i).length} technologies</small></a>`;
+const gtiles=l=>`<div class="grid guides">${l.map(e=>tile(e,e.d)).join('')}</div>`;
+const P={
+home(){const c=t=>of(t).length;return`<h2>Start here</h2>${gtiles(['getting-started','food','mood','base-defense','research','victories'].map(i=>get('guide',i)))}<p><a href="#guides">All ${c('guide')} guides</a></p><h2>The nine ages</h2><div class="ages">${AGES.map(ageCard).join('')}</div><h2>Look things up</h2><div class="grid">${[['buildings','Buildings','building','stone_keep'],['items','Items','item','stew'],['weapons','Weapons','item','composite_bow'],['armor','Armor','item','plate_armor'],['tech','Technologies','building','research_bench'],['animals','Animals','animal','deer'],['crops','Crops','item','wheat'],['traits','Traits','trophy','envoy'],['biomes','Biomes','animal','frog'],['factions','Factions','trophy','conquest'],['trophies','Trophies','trophy','plate']].map(([u,n,t,i])=>{const k=Object.keys(CAT).find(k=>CAT[k][0]===u),q=u==='weapons'?of('item').filter(e=>e.wpn).length:u==='armor'?of('item').filter(e=>e.arm).length:c(k);return`<a class="tile" href="#${u}">${pic(get(t,i))}<span>${n}<small>${q} pages</small></span></a>`}).join('')}</div>`},
+guides(){return title('Guides','How everything works, in plain words.')+uniq(GUIDES.map(g=>g.g)).map(g=>`<h2>${g}</h2>${gtiles(of('guide').filter(e=>e.g===g))}`).join('')},
+ages(){return title('The nine ages','Your colony starts in the Stone Age. One key technology opens each age after it.')+`<div class="ages">${AGES.map(ageCard).join('')}</div>`},
+buildings:()=>browse('building','Everything you can put on the map, and a few things only others can.'),
+items:()=>browse('item','Materials, food, gear and trade goods.'),
+weapons:()=>title('Weapons','Tap a column to sort. Attack is how well a weapon gets through armor.')+arms('weapons',of('item').filter(e=>e.wpn),[['Weapon',e=>e.n],['Damage',e=>e.wpn.dmg],['Attack',e=>e.wpn.atk],['Reach',e=>e.wpn.r?e.wpn.rng:0,e=>e.wpn.r?e.wpn.rng:'Close']],['All','Melee','Ranged'],(e,o)=>o==='All'||(o==='Ranged')===!!e.wpn.r),
+armor:()=>title('Armor and clothes','Tap a column to sort. Clothes are for warmth; armor is for staying in one piece.')+arms('armor',of('item').filter(e=>e.arm),[['Gear',e=>e.n],['Armor',e=>e.arm.def_||0,e=>e.arm.def_||'None'],['Worn on',e=>e.arm.slot||'']],['All','Armor only','Clothes only'],(e,o)=>o==='All'||(o==='Armor only')===!!e.arm.def_),
+tech(){const l=of('tech').sort((a,b)=>a.a-b.a||a.cost-b.cost);const a=F.atech||'';return title('Technologies','All of them, cheapest first within each age.')+agesel('tech')+`<div class="rows">${groups(l.filter(e=>a===''||e.a==a),e=>AGES[e.a]+' Age',e=>e.cost.toLocaleString('en-US')+' points. '+e.d,'guides')}</div>`},
+animals:()=>title('Animals','Wild neighbors, livestock and a few things that want to eat you.')+groups(of('animal'),e=>e.g,e=>e.hp+' health'),
+crops:()=>title('Crops','Pick one by tapping a growing zone. Some only grow in certain biomes.')+groups(of('crop'),e=>e.biomes?'Special biomes only':'Anywhere',e=>'Gives '+e.y,''),
+traits:()=>title('Traits','Every colonist has two or three. Any mix can happen, except for flat contradictions.')+groups(of('trait'),e=>e.g,e=>e.d,'guides'),
+biomes:()=>title('Biomes','Where you settle decides your weather, wildlife and crops.')+`<div class="grid guides">${of('biome').map(e=>tile(e,(e.hard?'Hard. ':'')+(e.temp?`Summer ${e.temp[1]} °F, winter ${e.temp[3]} °F`:'Sea on the east edge'))).join('')}</div>`,
+factions:()=>title('Factions','Who else lives here, and how they feel about you.')+groups(of('faction'),e=>e.large?'Large worlds only':e.a?'Arrives in the '+AGES[e.a]+' Age':'There from the start',e=>e.peace?'Peaceful':'Starts '+e.start.toLowerCase(),''),
+trophies:()=>title('Trophies','Earn these once and keep them across every colony.')+`<div class="grid guides">${of('trophy').map(e=>tile(e,e.d)).join('')}</div>`};
+const agePage=i=>{const g=GATE[i]&&get('tech',GATE[i]),b=of('building').filter(e=>e.a===i&&e.g!=='Not buildable'),t=of('tech').filter(e=>e.a===i).sort((a,b)=>a.cost-b.cost),it=of('item').filter(e=>e.a===i),nav=(j,x)=>AGES[j]?`<a href="#age-${AF[j]}">${x}${AGES[j]}</a>`:'';
+return`<p class="crumb"><a href="#home">Wiki</a> › <a href="#ages">Ages</a></p><div class="age" style="background:${AC[i]};margin-top:12px;padding:24px;cursor:auto"><h1 style="font-family:'${AF[i]}',Title,serif">${AGES[i]} Age</h1><span style="font:19px/1.4 'Alegreya Sans',sans-serif;max-width:60ch">${INTRO[i]}</span></div>${g?`<p>Opens when you finish ${link(g)} (${g.cost.toLocaleString('en-US')} research points).</p>`:'<p>Every colony starts here.</p>'}`+sec('Technologies',chips(t))+sec('Buildings',chips(b))+uniq(it.map(e=>e.g)).map(k=>sec(k,chips(it.filter(e=>e.g===k)))).join('')+`<p>${[nav(i-1,'← '),nav(i+1,'→ ')].filter(Boolean).join(' &nbsp; ')}</p>`};
+let last='',went=false;const spot={};history.scrollRestoration='manual';document.addEventListener('click',ev=>{if(ev.target.closest('a[href^="#"]')){spot[last]=scrollY;went=true}},true);
+const show=()=>{let r=location.hash.slice(1)||'home';
+ if(r==='random'){const p=DB.filter(e=>V[e.t]&&e.t!=='recipe');const e=p[Math.floor(Math.random()*p.length)];location.replace(url(e));return}
+ let html,sect=r,m=r.match(/^([a-z]+)-(.+)$/);
+ if(P[r])html=P[r]();else if(m&&m[1]==='age'&&AF.includes(m[2])){html=agePage(AF.indexOf(m[2]));sect='ages'}
+ else{const e=m&&V[m[1]]&&by[m[1]+':'+(m[1]==='guide'?m[2]:m[2].replace(/-/g,'_'))];if(e){html=V[e.t](e);sect=e.wpn?'weapons':e.arm?'armor':CAT[e.t][0]}else{html=title('Page not found','That page isn’t in the wiki. Try the search box.')}}
+ $('#hero').innerHTML=r==='home'?`<div class="hero"><img src="banner.webp" width="1024" height="500" alt="Kindled Ages: a campfire, a castle, a steam town and a rocket along one river"><div class="w"><h1>The wiki</h1><p>Every building, blade and beast from the Stone Age to the Digital Age.</p></div></div>`:'';
+ $('#main').innerHTML=html;
+ $('#nav').innerHTML=NAV.map(([u,n])=>`<a href="#${u}"${u===sect?' aria-current="page"':''}>${n}</a>`).join('');
+ const c=$('#nav [aria-current]');if(c)$('#nav').scrollLeft=c.offsetLeft-$('#nav').offsetLeft-60;
+ if(r!==last){scrollTo(0,went?0:spot[r]||0);last=r;went=false}};
+const find=s=>{s=s.trim().toLowerCase();if(!s)return[];return DB.filter(e=>e.t!=='recipe').map(e=>{const n=e.n.toLowerCase();return[e,n===s?0:n.startsWith(s)?1:n.includes(' '+s)?2:n.includes(s)?3:((e.d||'')+(e.b||'')).toLowerCase().includes(s)?(e.t==='guide'?4:5):9]}).filter(x=>x[1]<9).sort((a,b)=>a[1]-b[1]||a[0].n.length-b[0].n.length).slice(0,14).map(x=>x[0])};
+const q=$('#q'),hits=$('#hits'),sug=()=>{const l=find(q.value);hits.hidden=!q.value.trim();hits.innerHTML=l.length?l.map(e=>`<a href="${url(e)}">${pic(e)}<span>${h(e.n)}<small>${h({tech:'Technology',building:'Building',item:e.g}[e.t]||cap(e.t))}</small></span></a>`).join(''):'<p>No pages match that.</p>'},shut=()=>{hits.hidden=true;q.value=''};
+q.addEventListener('input',sug);q.addEventListener('focus',sug);q.addEventListener('keydown',ev=>{const a=hits.querySelector('a');if(ev.key==='Enter'&&a){location.hash=a.getAttribute('href');shut();q.blur()}if(ev.key==='Escape')shut();if(ev.key==='ArrowDown'&&a){ev.preventDefault();a.focus()}});
+hits.addEventListener('keydown',ev=>{const a=document.activeElement;if(ev.key==='ArrowDown'){ev.preventDefault();a.nextElementSibling?.focus()}if(ev.key==='ArrowUp'){ev.preventDefault();(a.previousElementSibling||q).focus()}if(ev.key==='Escape')shut()});
+hits.addEventListener('click',ev=>{if(ev.target.closest('a'))shut()});document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('.find'))hits.hidden=true});
+$('#main').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;if(b.dataset.s){const[id,i]=b.dataset.s.split(':'),c=F['s'+id]||[1,-1];F['s'+id]=[+i,c[0]===+i?-c[1]:(+i?-1:1)]}else{const f=b.closest('[data-f]');if(!f)return;F[f.dataset.f]=b.textContent}show()});
+$('#main').addEventListener('change',ev=>{const a=ev.target.dataset.a;if(a){F['a'+a]=ev.target.value;show()}});
+AF.forEach(f=>document.fonts.add(new FontFace(f,`url(${f}.woff2)`)));
+addEventListener('hashchange',show);
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{DB=d;rec=d.filter(e=>e.t==='recipe');rec.forEach(r=>{r.ing??={};r.out??={}});GUIDES.forEach(g=>{g.t='guide';DB.push(g)});
+ for(const e of DB){by[e.t+':'+e.id]=e;if(e.t!=='recipe'){names[e.t+':'+e.n.toLowerCase()]??=e}}
+ for(const t of['guide','building','item','animal','faction','biome','trait','tech'])for(const e of of(t))names[e.n.toLowerCase()]??=e;
+ names.weapons='#weapons';names.armor='#armor';window.WIKI={DB,V,names,url,mark};show()}).catch(()=>{$('#main').innerHTML='<p>The wiki couldn’t load its pages. Reload to try again.</p>'});
+}</script></body></html>
