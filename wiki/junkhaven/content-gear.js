@@ -7,6 +7,7 @@ Most weapons are **found, not made**. Dungeon chests hand out weapons from their
 - **Crafted weapons** roll up to Rare and are 15 to 20% weaker than the same weapon found.
 - **Hit** is damage at Common with no upgrades. Each step of rarity adds 15%, and each upgrade level adds 6%.
 - **Seconds** is the time between attacks, so lower is faster.
+- **Effect** only happens on every hit if the weapon is Legendary. Below that it's 25% for Common, 35% Uncommon, 45% Rare and 60% Epic, unless the table gives its own chance. See [[combat-how-often-they-happen|how often effects happen]].
 - Tech weapons run on batteries, which are also your money.
 ## Craftable
 | Weapon | Type | Biome | Hit | Seconds | Crit | Effect | Made at | Cost |
@@ -62,9 +63,9 @@ Most weapons are **found, not made**. Dungeon chests hand out weapons from their
 ## Unique weapons
 Always Legendary, and you can't craft them.
 | Weapon | Type | Hit | Seconds | Crit | Effect | Where |
-| ~icons_w_rubber_chicken~ The Rubber Chicken | Melee | 3 | 0.45 | 25% | Daze (50%) | Junk piles, rare |
+| ~icons_w_rubber_chicken~ The Rubber Chicken | Melee | 3 | 0.45 | 25% | Daze, every hit | Junk piles, rare |
 | ~icons_w_leaf_blower~ Leaf Blower 9000 | Tech, battery, two-handed | 3 | 0.35 | 2% | - | Junk piles, rare |
-| ~icons_w_golden_wrench~ Golden Wrench | Melee | 13 | 0.6 | 20% | Daze (35%) | Buried stash in the city |
+| ~icons_w_golden_wrench~ Golden Wrench | Melee | 13 | 0.6 | 20% | Daze, every hit | Buried stash in the city |
 | ~icons_w_kevin_stapler~ Kevin's Stapler | Gun, no ammo | 9.5 | 0.35 | 10% | - | Buried stash in the desert |
 | ~icons_w_matron_fang~ Matron's Fang | Melee | 5.5 | 0.55 | 12% | - | [[matron|The Hollow Matron]] |
 | ~icons_w_tide_harpoon~ Tidecaller's Harpoon | Gun, no ammo, two-handed | 40.5 | 1.5 | 15% | - | [[tidecaller|The Tidecaller]] |
@@ -230,7 +231,7 @@ A junk slot machine for your gear. One pull costs 50 batteries.
 | Result | What happens |
 | Lower rarity | Nothing. It never goes down |
 | Same rarity | Its bonuses are rerolled |
-| Higher rarity | It goes up and rolls new bonuses |
+| Higher rarity | It goes up and rolls new bonuses. A weapon's [[combat-how-often-they-happen|effect]] happens more often, too |
 This is the only way to reroll bonuses, and the only way to push crafted gear past Rare. Building it costs 40 Metal Plate, 15 Circuit, 8 Servo, 50 Battery and 10 Sea Glass.
 ## Repairs
 Gear wears out with use. The Workbench has a **Repair all** button for everything you carry. Multitools only ever ask for scrap and wire, so a broken one never needs something you'd have to mine.
@@ -415,7 +416,8 @@ A card teaches you one recipe for good. Any card can also turn up in a dungeon c
 === farming | Farming and livestock | Village life | Crops, seasons, seeds, honey and strange animals.
 ## Growing crops
 - Build a Farm Plot, tap it and pick a seed.
-- Dry crops take twice as long. Rain, Rain Barrels, Clean Water, a ditch beside the plot or an enemy Sprinkler Bot will all water them.
+- Dry crops take twice as long. Rain, Rain Barrels, Clean Water or an enemy Sprinkler Bot will all water them.
+- A plot touching water never dries out, and corners count. That can be a Pond, the coast or a ditch you dug.
 - Out of season, crops take twice as long. A **Greenhouse** ignores the seasons and doubles growth speed.
 - Harvesting doesn't give seeds back. The Farming Station turns one crop into 0 to 3 seeds.
 | Crop | Days | Harvest | In season |
@@ -567,6 +569,8 @@ They won't work after missing both meals in a day, or after missing meals two da
 - Jobs go to level 10. At 5 they stop learning until you promote them, and a promotion is **permanent**.
 - Changing jobs starts over at level 1, once every 5 days. You have 30 minutes of game time to undo a mistake.
 - Settlers wear armor and carry weapons you leave in a **Gear Locker**. Guards pick first.
+- You can pick where a settler puts what they bring in. Talk to them, tap **Storage**, then choose from the list or tap **Point** and tap the chest itself. It works for every job except Guard.
+- Only Farmers and Chefs can be sent to a pantry or fridge. If the spot you picked is full, they go back to their usual one.
 - A Scavenger makes one trip a day and learns from it. If there's no room for their finds, they hold on to them until you make some.
 ## Friendship with you
 Talk daily, give gifts they like and do their requests. Each heart makes trades with them 8% cheaper. At 3 hearts they leave gifts. At 4, some teach a recipe.
@@ -589,6 +593,7 @@ Settlers are only ever knocked out. In a raid they're down until morning, and an
 
 === buildings | Buildings and stations | Village life | What to build, what it costs and what it does.
 Builds go up instantly once you pay. The **Pick Up** tool packs a build into your bag so you can place it again for free. **Remove** gives half back.
+Crafting stations, storage and most other small builds can be turned four ways before you place them. Walk-in buildings, floors, rugs and paths can't.
 ## Crafting stations
 Each upgrades from Lv1 to Lv3 for materials.
 | Station | Cost | Makes |
@@ -671,6 +676,9 @@ Any bed works for sleeping and as a respawn point. A plain Bed costs 3 Cloth and
 - Away from the village you can sleep through a raid. It plays out without you.
 - A **Sleeping Bag** (4 Cloth, 4 Fiber) works anywhere but doesn't set your respawn point.
 - Naps heal you and cost 15 water.
+- Tap while the sky rolls by to skip ahead.
+## Morning recap
+Be in your village or at one of your camps at dawn and you get a card with yesterday's numbers: monsters beaten, loot bagged, batteries, fish, levels and knockouts. [[debra|D.E.B.R.A.]] adds a review. Tap the card to close it.
 
 === storage | Storage | Village life | Chests, pantries, fridges and a pocket dimension.
 Crafting reaches into nearby chests. **Sort into storage** sends each item to a nearby chest that already holds some.
@@ -774,6 +782,8 @@ Every few nights something attacks the village. You get a warning at 6 PM, or 5 
 | Third | Two waves of Zoombos and Sprinkler Bots |
 | Fourth on | 2 to 4 waves of 3 to 8, from the biome you're up to and the next one |
 Raiders come from any side. They only damage **walls, gates and turrets**.
+When the alarm goes, your guards run to the side the raid is coming from and hold there. Everyone else runs home. Most raiders carry torches, or red lamps if they're robots, so you can spot them in the dark.
+Survive and you also get what they left behind: 10 Scrap, 2 Circuit and 1 Servo from robots, or 5 Cloth, 3 Chemicals and 3 Raw Meat from mutants.
 ## Walls and gates
 | Build | Health | Cost |
 | ~obj_junkwall~ Junk Wall | 80 | 3 Scrap |
@@ -837,7 +847,7 @@ Made at the Workbench. Each marks one biome on your map, and takes 3 of the prev
 Batteries are the only currency. They don't take a bag slot, but they also power tech weapons, robots and some recipes, so every shot costs you.
 ## Earning
 | Source | Roughly |
-| Main quests | 7 for the first up to 63 near the end |
+| Main quests | 7 for the first up to 78 near the end |
 | Bounty Board | 6 to 30 a job |
 | Settler requests | 4 to 9 for items, 10 to 20 for home wishes |
 | Bonus bosses | 25 to 40 a win |
@@ -1132,15 +1142,18 @@ Trophies also unlock as achievements on Google Play Games. Sign-in is optional.
 @ Platform: Android, on Google Play
 @ Price: $3.99, once
 @ Plays: Offline, single player
-@ Wiki covers: Version 2.93
+@ Wiki covers: Version 3.01
 Junkhaven is an offline post-apocalyptic crafting game with a top-down view. Scavenge ruins, build a settlement from scrap, recruit settlers, and fight mutants and rogue machines across eight biomes. No ads, no accounts, no microtransactions.
 ## Languages
 11: English, Spanish, Portuguese, German, French, Russian, Turkish, Indonesian, Japanese, Korean and Traditional Chinese. There's also "Canadian, eh".
 ## Cloud saves
 Optional, through Google Play Games. Without it, saves stay on your phone.
-- On a new phone, sign in and open **Load game**. Pick "Restore from the cloud", or "Use newer cloud save" if you've played further somewhere else.
-- An older backup is kept as "Older cloud backup" when a different game replaces it.
+- On a new phone, open **Load game**, tap **Restore a cloud save** and sign in. You'll see everything you have in the cloud. Tap **Restore** on the one you want.
+- If that slot already has a game in it, you're asked before it's replaced. Restoring wipes the one on your phone.
+- When a different game replaces a backup, the old one stays in the list as "older backup".
 - The Menu shows when you were last backed up.
+## This wiki
+The **Wiki** button on the title screen opens this site.
 ## Support
 Email support@goblinstewgames.com.
 `);

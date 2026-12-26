@@ -39,6 +39,7 @@ Keyboard windows: I for the Bag, C for Character, B for Craft and Build, T for T
 - **Top right:** the minimap, then the quest tracker. Tick up to 2 recipes to track their materials here too.
 - **Bottom:** health, food and water, the hotbar, then the buttons for Bag, Character, Craft, Talents and Menu.
 - **Boss bar:** appears when a boss is within 16 tiles.
+- **Left side:** notices slide in as small cards, up to three at once.
 ## Map
 - The map is dark until you explore it. Pinch to zoom.
 - Tap anywhere on the big map to leave one of 10 marker icons. You can have 40. Tap a marker to remove it.
@@ -83,6 +84,7 @@ Enemies wind up 10% faster on Normal and 20% faster on Hard, so you get less war
 Every enemy attack shows a red zone first. If you're standing in it when it fires, it hits. Move or dodge.
 ## Basics
 - Dodging also drops your target, so you won't walk straight back in.
+- Dodge in the last quarter second before a hit lands and it's a **Perfect dodge**, with a beat of slow motion.
 - Critical hits knock normal enemies out of a wind-up. Bosses don't care.
 - Defense has no hard stop until 75%: 10 defense cuts damage by 17%, 30 by 37%, 50 by 50%, 100 by 67%.
 - Enemies can't see through walls, gates or buildings. One that loses sight of you for 4 seconds gives up.
@@ -92,12 +94,24 @@ Every enemy attack shows a red zone first. If you're standing in it when it fire
 | Bleed | Damage over time, stacks 3 times. Robots don't bleed |
 | Poison | Damage over time, and the target hits weaker. Not robots |
 | Chill | 3 stacks freeze the target solid |
-| Shock | A short stun that jumps to the nearest enemy within 3 tiles |
+| Shock | A short stun that jumps to the nearest enemy within 3 tiles. The Copper Shock Baton only jumps 1 hit in 10 |
 | Armor Break | The target takes more damage |
 | Daze | The target runs away |
 | Burn | Damage over time |
 | Slow and Pull | Exactly what they sound like |
 Effects are half as long on bosses, and bosses can't be frozen or dazed.
+### How often they happen
+Only a Legendary weapon sets off its effect on every hit. Below that, it's a roll that depends on rarity.
+| Rarity | Chance per hit |
+| Common | 25% |
+| Uncommon | 35% |
+| Rare | 45% |
+| Epic | 60% |
+| Legendary | Always |
+- A few weapons have their own chance below Legendary instead: the Nailer (20%) and the Hockey Stick (50%).
+- The Boat Hook always pulls, and the Sun Rifle always burns on a crit.
+- Shock and incendiary ammo roll the same way, using the gun's rarity. Armor-piercing rounds always work.
+- The weapon's card in your Bag shows its exact chance.
 ## Status effects dealt to you
 | Effect | Who does it, most likely first |
 | Bleed | Logging Bot, Driller Bot, Axe Shambler, Moss Bear, Mutant Anglerfish, Two-Headed Gator, Crab Mech, Pirate Deckhand Bot, Vulture Drone, Mutant Cave Bat, Mutant Raccoon |
@@ -171,9 +185,9 @@ Quests come one at a time from whoever's in the story. Some only open once you'v
 | Batteries talk | Hank | Build Rosa's Spot and meet Rosa. Needs 2 settlers | 29 | 13 |
 | Hold the line | Hank | Put up 4 walls, a gate and a turret | 40 | 15 |
 | Mow 'em down | Hank | Build a Lawnmower Guard | 42 | 15 |
-| The Hollow Matron | Hank | Beat [[matron|The Hollow Matron]] | 36 | 27 |
-| A roof for Kathyrn | Hank | Build Kathyrn's Cottage | 37 | 18 |
-| Hank's place | Hank | Build Hank's Garage-House | 46 | 20 |
+| The Hollow Matron | Hank | Beat [[matron|The Hollow Matron]] | 34 | 27 |
+| A roof for Kathyrn | Hank | Build Kathyrn's Cottage | 38 | 18 |
+| Hank's place | Hank | Build Hank's Garage-House | 47 | 20 |
 | Breathe easy | Hank | Craft the Radiation Scrubber | 33 | 20 |
 | Into the glow | Hank | Beat [[stag|The Blight Stag]] | 50 | 40 |
 | The Tidecaller | Hank | Beat [[tidecaller|The Tidecaller]] | 42 | 50 |
@@ -518,9 +532,11 @@ Dungeons are off your map until you find them, read a map or hear a rumor. Every
 ## The rules
 - A dungeon remembers everything until the **second dawn** after you first went in. Then it refills.
 - Leave by an exit and you keep everything. Get knocked out and you lose that run's loot.
+- The bottom floor always has a way out right by the big chest, so you don't have to walk back up. Dungeons with 3 or more floors can have one partway down too.
 - An Escape Flare gets you out from anywhere.
 - The zone's hazard still hurts underground.
 - Any chest can also hold relics, audio logs, blueprints, hats and maps.
+- If there's an Epic or Legendary inside, the chest shows it off before it opens.
 ## Every kind
 | Dungeon | Where | Puzzle to go down | What it asks of you |
 | ~obj_dchest_sewer_big~ Sewer | Suburbs | Pressure valve | Turn the wheel to keep the needle in the green |
@@ -1086,6 +1102,8 @@ About 10 seconds after the screen breaks, she uploads herself into a walking tan
 D.E.B.R.A. controls the robots. She watches you through her drones and comments on your life over the radio in the voice of a disappointed parent. Nobody in the wasteland knows what the letters mean, and she isn't telling.
 ## Things she does
 - Radios in every 5 to 15 minutes with an opinion. Her biggest lines are spoken out loud, in English. Turn her voice down or off in Options.
+- Pays attention. She only mentions your hat if you're wearing one, or the rain if it's raining.
+- Reviews each biome the first time you walk in, and your day the [[bed|morning after]].
 - Names your first backpack. She's upset if you take it off.
 - Reminds you to drink water and stretch after 45 minutes of play.
 - Sends tougher robots as you get stronger.
@@ -1093,7 +1111,9 @@ D.E.B.R.A. controls the robots. She watches you through her drones and comments 
 - "You keep tapping trees like they owe you money. They don't. I checked their records."
 - "I'm not saying your fence is weak. I'm saying a strong breeze has opinions."
 - "I practiced being nice today. It lasted almost four seconds. Personal best."
-- "I watched you fish for an hour. You caught a boot. I was rooting for the boot."
+- "I watched you fish for an hour. I was rooting for the fish."
+- "Nice hat. Did you lose a bet?"
+- "You have so many chests. I looked inside one. It was sticks. Why so many sticks?"
 See [[debra-fight|how to fight her]].
 
 === kathyrn | Kathyrn | Characters | Carpenter, first aid, pink ponytail. She finds you first.
