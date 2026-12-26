@@ -34,6 +34,7 @@ All twelve [[tier-1|Tier 1]] techs cost only Rust Packs. A good order:
 === controls | Controls and menus | Guides | Tapping, building, dragging items and every button on the screen.
 Everything is a tap. There's no joystick and nothing to time.
 ## Moving and mining
+<<img mining|The miner swinging a pickaxe at a cracked iron rock, with copper, coal and crystals around him|Everything cracks as you mine it. On plain rock, the cracks show how close it is to breaking. On ore and crystals, they fade once you stop.>>
 - Tap the floor to walk there. Tap a rock to walk over and mine it.
 - Hold on a rock to keep mining. When it breaks, you step into the gap and start on the next one in line, so holding digs a tunnel.
 - Tapping fast isn't quicker than holding.
@@ -129,7 +130,7 @@ Machines nearest a generator are powered first. When the supply runs out, everyt
 ## Batteries
 A [[battery]] stores 6,000 kW-seconds and gives back up to 200 kW, so a full one covers 200 kW for 30 seconds. **Battery Banks** triples the storage. They only charge from power nobody else is using.
 ## What machines use
-<<img lava|Two thermal generators sitting on a lava pool|Thermal generators sit right on the lava. Lava can't hurt you or your machines.>>
+<<img lava|Two thermal generators sitting on a lava pool in a moss warren|Thermal generators sit right on the lava. Lava can't hurt you or your machines.>>
 Every machine's page lists its power use. The hungriest are the [[super_assembler]] (400 kW), [[large_assembler]] (150 kW), [[refinery]] and [[crystal_drill]] (120 kW each). Idle machines use nothing.
 
 === belts | Belts and splitters | Factory | Moving things in bulk: speeds, splitters, tunnels and bridges.
@@ -221,7 +222,7 @@ There are two fluids: [[crude_oil]] and [[water]]. Pipes carry both.
 - [[underground_pipe|Underground pipes]] cross a 7-tile gap.
 
 === rails | Rails and mine carts | Factory | Hauling between caves: laying track, stations, loaders and smart routing.
-<<img rails|A loop of mine rail with carts and two stations, lit by lamps|A rail loop with two stations. Carts keep circling and drop off what each station asks for.>>
+<<img rails|A loop of mine rail with carts and two stations, below a row of big machines|A rail loop with two stations. Carts keep circling and drop off what each station asks for.>>
 Rails are the cheapest way to cover distance: 4 tiles of track cost 2 iron plates and 2 stone.
 ## A simple line
 - Lay [[mine_rail]] in a line. Pieces link up by themselves.
@@ -261,7 +262,7 @@ A powered station uses one pack every 3 seconds, or 20 a minute. More stations a
 Escaping takes 100 of the 172 one-off techs. The [[escape-path]] page has the full list, so you can skip the rest until you want them.
 
 === defense | Walls, lights and arrays | Factory | Keeping creatures out with light, sound and smell. There are no guns down here.
-<<img defend|A lamplit base behind a stone and iron wall, with five creatures in the dark outside|Lamps and a resonator behind stone and iron walls. The creatures stay out where it's dark.>>
+<<img defend|A lamplit base behind a stone and iron wall, with six creatures in the dark outside|Lamps, a floodlamp and a resonator behind stone and iron walls. The Lurker and the Spore Crawler are already regretting this.>>
 You can't kill creatures, and you don't need to. Every defense makes them leave.
 ## What scares what
 | Creature | Lamps | Resonator | Light or sound array | Smell array |
@@ -297,6 +298,7 @@ Everything here goes dead without power, so give your defenses a spot near the g
 The **Burst Suit** tech gives you a button that scares every creature within 6 tiles away for about 6 seconds. It uses 60% of the suit's charge, which refills in about 50 seconds. Scare 50 creatures this way for the Pest Control [[achievements|achievement]].
 
 === explosives | Explosives | Factory | Five charges for clearing rock, from a keg to an atomic bomb.
+<<img blast|A demolition charge going off, with a round hole opening up in solid rock|A Demolition charge clears everything within 5 tiles. Yes, you can stand right next to it.>>
 Place a charge, tap it to light it, and it goes off after 3.5 seconds. Charges only break cave rock. Your machines, your walls and you are perfectly safe.
 | Charge | Clears | Tier | Key ingredient |
 | ~powder_keg~ [[powder_keg]] | 2 tiles around it | 2 | Coal and stone |
@@ -318,8 +320,10 @@ Craft one, and a **Ride** button appears while it's in your bag. You can only ri
 | Fuel | Coal | None |
 | Mining | No, hop out first | 3x3 rock every 2 seconds |
 ## ~coal_buggy~ Coal Buggy
+<<img buggy|The miner driving a red Coal Buggy through a tunnel|>>
 The tank holds 20 coal at 30 seconds each, so a full one lasts 10 minutes of driving. It burns nothing while parked. Tap **Fuel** to fill it from your bag. See [[coal_buggy]].
 ## ~dig_mech~ Dig Mech
+<<img mech|The orange Dig Mech drilling into a rock wall, sparks flying|>>
 Tap rock to clear a 3x3 block, or 5x5 after **Heavy Drill Heads**. All the stone goes into your bag. It's the best way to join caves together, and Heavy Drill Heads is on the [[escape-path]] anyway. See [[dig_mech]].
 
 === fog | Cave fog | The cave | Pollution: what makes it, what it does and how to get rid of it.
@@ -431,7 +435,7 @@ Wandering creatures can't stay here. Anything that strays in gets turned around.
 You'll need lead, echo crystals and water before long, and none of them are here. Iron, copper and coal last a good while: each rock holds 1,200.
 
 === glow-grotto | Glow grotto | Biomes | Purple stone, teal mushrooms and slow, sweet slugs.
-<<img glow-grotto|A purple cave with a patch of glowing teal glowcaps|A patch of glowcaps.>>
+<<img glow-grotto|A purple and teal cave with a patch of glowing glowcaps and a Lantern Slug|A patch of glowcaps, and a Lantern Slug on its way somewhere.>>
 @ Material: [[glowcap]]
 @ Creature: [[lantern-slug]]
 @ Extra ore: Coal, echo crystals
@@ -442,7 +446,7 @@ Extra coal makes it a decent spot for a steam plant, if there's water.
 [[lantern-slug|Lantern Slugs]] crawl toward lamps instead of away from them. Use a light, sound or smell array here.
 
 === frost-hollow | Frost hollow | Biomes | Pale blue ice, frost salt and something small and very quick.
-<<img frost-hollow|An icy blue cave with frost salt and glow crystals|Frost salt crystals, with glow crystals nearby.>>
+<<img frost-hollow|An icy blue cave with snowy rock, frost salt, glow crystals and three Frost Mites|Frost salt crystals, glow crystals and a pack of Frost Mites.>>
 @ Material: [[frost_salt]]
 @ Creature: [[frost-mite]]
 @ Extra ore: Glow crystals, lead
@@ -453,7 +457,7 @@ With extra glow crystals and lead as well, a frost hollow is one of the best cav
 [[frost-mite|Frost Mites]] come in threes and they're the fastest thing down here. They hate lamps, so light the place first.
 
 === ember-basin | Ember basin | Biomes | Warm red rock, brimstone and crabs that wreck walls.
-<<img ember-basin|A red-brown cave with yellow brimstone and a pool of water|Brimstone, with iron and coal close by.>>
+<<img ember-basin|A dark cave with glowing cracks, a patch of yellow brimstone and a Magma Crab|Brimstone, with iron close by and a Magma Crab on patrol.>>
 @ Material: [[brimstone]]
 @ Creature: [[magma-crab]]
 @ Extra ore: Iron, coal
@@ -464,7 +468,7 @@ Extra iron and coal make this the natural place for steel.
 [[magma-crab|Magma Crabs]] ignore lamps and resonators, and hit walls three times as hard as anything else. Bring an array.
 
 === moss-warren | Moss warren | Biomes | Green, soft and quiet, with something in it that runs.
-<<img moss-warren|A mossy green cave around a small lake|Moss beside a small lake.>>
+<<img moss-warren|A mossy green cave with a small lake and a Moss Stalker|Moss, a small lake and a Moss Stalker minding its own business.>>
 @ Material: [[moss_fiber]]
 @ Creature: [[moss-stalker]]
 @ Extra ore: Copper, glow crystals
@@ -475,7 +479,7 @@ Copper is the scarcest common ore. The rocks out here are small, but there are e
 [[moss-stalker|Moss Stalkers]] rush you from up to 7 tiles away. A [[resonator]] keeps them off.
 
 === bone-pit | Bone pit | Biomes | Dusty, bleached and rattling with skitterers.
-<<img bone-pit|A dusty tan cave with rows of bones|Bone fields. Grind them for steel walls.>>
+<<img bone-pit|A dusty tan cave with rows of bones, a horned skull and a Rib Skitterer|Bone fields. Grind them for steel walls.>>
 @ Material: [[bone_dust]]
 @ Creature: [[rib-skitterer]]
 @ Extra ore: Lead, iron
@@ -486,7 +490,7 @@ It's also the richest cave for lead, which you'll want by the hundred for batter
 [[rib-skitterer|Rib Skitterers]] are quick and bite walls half again as hard. Lamps don't bother them. Smell does.
 
 === crystal-vault | Crystal vault | Biomes | Eight caves on the edge of the world, packed with crystal.
-<<img crystal-vault|A violet cave dotted with glow, echo and deep crystals|All three crystals in one cave.>>
+<<img crystal-vault|A violet cave dotted with glow, echo and deep crystals, with a Glow Maw nearby|All three crystals in one cave.>>
 @ Material: Glow, echo and deep crystals
 @ Creature: No special one
 @ Extra ore: All three crystals
@@ -499,6 +503,7 @@ There's no vault creature, but one ordinary wanderer lives in each, like in any 
 - A [[crystal_gen]] burns deep shards, so a vault can power itself.
 
 === creatures | Creatures | Creatures | Eight kinds, no fighting. Who lives where and what sends them running.
+<<img creatures|All eight creatures in two rows, wide-eyed, in front of a Light array|All eight, mid-panic in front of a Light array. Top: Lurker, Spore Crawler, Glow Maw and Lantern Slug. Bottom: Frost Mite, Magma Crab, Moss Stalker and Rib Skitterer.>>
 Creatures can't hurt you, and you can't hurt them. They chew on walls that stand between you and them, and on machines during [[raids]].
 | Creature | Lives in | Speed | Wall damage | Driven off by |
 | ~lurker~ [[lurker]] | Any cave | 1x | 5 | Lamps |
@@ -658,5 +663,5 @@ Below the Glow is a factory game set in a giant cave. You fall in, build your wa
 - Four music tracks and a different sound for each biome.
 - 11 languages: English, Spanish, Portuguese, German, French, Russian, Turkish, Indonesian, Japanese, Korean and Traditional Chinese.
 ## About this wiki
-Recipes, costs, ranges and speeds come from the game files of version 1.0.6. Belt, arm and drill speeds were measured by running the game. Unless a page says otherwise, numbers are for a fresh game with no research. Pictures are from the game too. The world map shows seed 11.
+Recipes, costs, ranges and speeds come from the game files of version 1.0.13. Belt, arm and drill speeds were measured by running the game. Unless a page says otherwise, numbers are for a fresh game with no research. Pictures are from the game too. The world map shows seed 11.
 `];

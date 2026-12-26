@@ -68,10 +68,10 @@ img,video,.sp{image-rendering:pixelated}
 <div>
 <h1><img src="img/logo.webp" width="230" height="170" alt="Below the Glow wiki"></h1>
 <p>You fell down a hole. There's iron, there's coal, and there's something with too many legs. This wiki has every recipe, machine, creature and tech you need to build your way back out.</p>
-<p>Up to date for version 1.0.6.</p>
+<p>Up to date for version 1.0.13.</p>
 <div class="go"><a href="#start">New here? Start digging</a><a href="#calculator">Factory calculator</a></div>
 </div>
-<figure><video id="film" src="img/factory.mp4" poster="img/factory.webp" muted loop playsinline aria-label="A small factory running in the game: drills, belts, a furnace, an electric forge and assemblers lit by lamps"></video></figure>
+<figure><video id="film" src="img/factory.mp4" poster="img/factory.webp" muted loop playsinline aria-label="A small factory running in the game: drills, belts, a furnace, an electric forge and assemblers lit by lamps, with the miner digging ore in the middle"></video></figure>
 </div>
 <div class="band wall"><div><h2>Every item and machine</h2><p>Tap one for its recipe, what it's used in and how it works.</p><div id="wall"></div></div></div>
 <div class="band"><div><h2>Where you'll be digging</h2><p>One safe cave, five biomes and the crystal vaults at the edge of the world. Here's <a href="#world">how they fit together</a>.</p><div class="bio" id="bio"></div></div></div>
@@ -96,7 +96,7 @@ article p,article li{max-width:68ch}article ul{padding-left:22px;margin:10px 0}a
 .wrap{margin:14px 0 8px;clear:both}.wrap.free{clear:none}table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.45}
 th{text-align:left;padding:8px 10px;background:var(--deep);color:var(--glow);font-weight:600}td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}td:first-child{font-weight:600}
 tbody tr:hover{background:var(--row)}.flash{animation:f 2.4s}@keyframes f{0%,60%{background:#205a55}}
-.n{display:inline-flex;align-items:center;gap:10px}.sp{display:inline-block;flex:none;background-image:url(img/atlas.webp);background-repeat:no-repeat}.bx{display:inline-grid;place-items:center;flex:none;vertical-align:middle}
+.n{display:inline-flex;align-items:center;gap:10px}.sp{display:inline-block;flex:none;background-image:url(img/atlas.webp?v=1013);background-repeat:no-repeat}.bx{display:inline-grid;place-items:center;flex:none;vertical-align:middle}
 .run{animation:run var(--t,.8s) steps(var(--f)) infinite}@keyframes run{to{background-position-x:var(--e)}}
 @media(max-width:640px){.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:8em minmax(0,1fr);gap:10px;border:0;padding:3px 4px}.stack td:first-child{display:block;font-size:17px}.stack td:not(:first-child)::before{content:attr(data-l);color:var(--dim)}.stack td:empty,.stack td.no{display:none!important}}
 .pic{margin:0 0 22px;clear:both}.pic img{display:block;width:100%;height:auto;border-radius:4px}.pic figcaption{color:var(--dim);font-size:14.5px;margin-top:6px}
@@ -118,9 +118,9 @@ footer{background:var(--deep);color:var(--dim);padding:26px 16px}footer p{max-wi
 <div class="read" id="read" hidden><nav id="nav" aria-label="All pages"></nav><div id="page"></div></div>
 <footer><p>Below the Glow is made by Goblin Stew. No creatures were harmed, because the game won't let you.</p><p><a href="#about">About the game and this wiki</a></p></footer>
 
-<script src="data.js"></script>
-<script src="content-guides.js"></script>
-<script src="content-items.js"></script>
+<script src="data.js?v=1013"></script>
+<script src="content-guides.js?v=1013"></script>
+<script src="content-items.js?v=1013"></script>
 <script>
 {
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
