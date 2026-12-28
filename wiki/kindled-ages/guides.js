@@ -1,14 +1,15 @@
 // Guide pages. Markup: "## heading", "- list item", "| table | row", **bold**, [[Page name]] or [[Page name|shown text]].
 window.GUIDES = [
 {id:'getting-started',g:'Start here',n:'Getting started',art:['building','campfire'],d:'Your first days, from an empty meadow to a roof and a cooked meal.',b:`
+!play|The first days of a Stone Age colony
 Your colonists choose their own jobs. You decide what gets built, what gets gathered and who should care most about it.
 ## Setting up a colony
 - **Biome.** [[Forest]] and [[Plains]] are the easy starts. [[Tundra]] and [[Mountains]] are marked Hard.
-- **Difficulty** sets how big raids are and how often they come. See [[Raids and storytellers]].
+- **Difficulty** sets how big raids are, how often they come and how forgiving life is. See [[Raids and storytellers]].
 - **Storyteller** sets the rhythm of trouble. It can't be changed later.
 - **World size** is Small, Medium or Large. Large worlds add two more hostile clans.
 ## What you start with
-You get a lit [[Campfire]], 115 wood, 40 stone, 40 potatoes, 20 berries, 8 meals, 8 bandages, 3 clubs and one [[Crude Bow|bow]]. Hard biomes add 60 potatoes, 12 meals and a second bow.
+You get a lit [[Campfire]], 115 wood, 40 stone, 40 potatoes, 20 berries, 8 meals, 8 bandages, 3 clubs and one [[Crude Bow|bow]]. Peaceful and Easy add 75 wood, 40 potatoes, 12 meals and 8 bandages. Hard biomes add 60 potatoes, 12 meals, 75 wood and a second bow.
 ## First-days checklist
 Finish these seven goals and everyone gets a mood boost.
 - Make a stockpile: Zones > Stockpile. Supplies sit on the ground until you do.
@@ -22,9 +23,11 @@ Finish these seven goals and everyone gets a mood boost.
 - A day lasts 15 minutes at normal speed. The faster speeds run at 2x and 5x.
 - Drag to look around, pinch to zoom, long-press for combat orders. Pausing to plan is always allowed.
 - A colony holds 10 colonists by default. Settings > Performance lets you set 5 to 20.
+- Game feels slow? Settings > Performance > Graphics: Low turns off firelight, cloud shadows and sparkling water.
 - The game autosaves every morning and when you leave the app. There are seven manual slots too.
 `},
 {id:'food',g:'Living',n:'Food and spoilage',art:['item','stew'],d:'Hunting, farming, cooking, and keeping it all from going bad.',b:`
+!farm|Six crops growing from sprout to ripe
 ## Getting food
 - **Hunt** with Orders > Hunt. Hunters need a ranged weapon. The kill drops a carcass, which a cook cuts up at a [[Butcher Table]].
 - **Farm** with Zones > Growing zone. Crops stop in winter, except inside a [[Greenhouse]], where they grow at half speed.
@@ -161,6 +164,7 @@ Bodies left lying around rot, upset everyone and spread sickness. Dig a [[Grave]
 - Freezing stops bodies from rotting, so winter buys you time.
 `},
 {id:'temperature',g:'Living',n:'Rooms and temperature',art:['building','stone_hearth'],d:'Staying warm, staying cool, and which heater does what.',b:`
+!night|Campfires and braziers lighting a colony at night
 A closed room with a roof keeps its own temperature. It drifts toward whatever is on the other side of its walls: the outdoors, the next room, or bare rock at a steady 54 °F.
 ## Heating
 | Device | What it does |
@@ -180,7 +184,10 @@ A closed room with a roof keeps its own temperature. It drifts toward whatever i
 - Warm clothes matter as much as warm rooms. A [[Fur Coat]] is a winter classic.
 `},
 {id:'seasons',g:'Living',n:'Seasons, weather and fire',art:['animal','bear_polar'],d:'Four seasons, five omens and the thing that burns your house down.',b:`
+!seasons|The same forest in spring, summer, autumn and winter
 Each season lasts 15 days, so a full year of weather is 60 days. Crops don't grow in winter and die after a few days of frost, so stock up in autumn.
+You can read the season off the land: some trees blossom in spring, leaves turn and blow away in autumn, and snow covers the ground, rocks and pines in winter. Rain leaves puddles, and fog rolls across the map.
+!rain|Rain filling a medieval village with puddles
 ## Big weather
 | Event | When | What it does |
 | Drought | Summer | Crops crawl for 4 to 6 days. Fields near water hold up better |
@@ -209,6 +216,7 @@ Powered buildings need a grid. A [[Power Pole]] links anything within 6 tiles, a
 - Three or more engines running together can bring smog. [[tech:Gas Lighting]] clears it up.
 `},
 {id:'combat',g:'Fighting',n:'Combat',art:['item','steel_sword'],d:'Drafting, armor, guns and staying alive.',b:`
+!battle|Colonists meeting a Medieval raid in the open
 Tap a colonist and press Draft. Then tap the ground to move and tap an enemy to attack. Long-press for Hold, Cover and Retreat.
 ## How armor works
 Each weapon has an attack value and each piece of armor has an armor value. If attack beats armor, the hit goes through. Skill raises both sides. **So does the age gap:** gear from a newer age gets a big edge over older gear. Now and then a lucky hit slips through anyway.
@@ -226,7 +234,8 @@ There's no ammunition to make. Guns fire a magazine, then reload.
 - Keep a medic behind the line, and build hospital beds before the fight.
 `},
 {id:'base-defense',g:'Fighting',n:'Defending your base',art:['building','watchtower'],d:'Walls, towers, moats, traps, and how raiders answer each one.',b:`
-Tap the shield button above the zoom buttons to see tower reach, the routes raiders would take and your weakest walls.
+!defense|Riflemen holding a sandbag line behind barbed wire
+Tap the shield button near the zoom buttons to see tower reach, the routes raiders would take and your weakest walls.
 | Defense | What it does |
 | [[Watchtower]] | 15% less harm, 2 tiles more reach, raids spotted an hour sooner |
 | [[Sharpened Stakes]] | Slow raiders hard and cut them |
@@ -254,11 +263,22 @@ A storyteller builds up threat over time and spends it on raids, fires, blight a
 | Cruel | Saves up and lets it all loose, with no breathers |
 | Wild | Anything, any time, and meaner as you grow |
 ## Difficulty
+!new_colony|The New Colony screen with its four difficulty levels
 | Level | Raids | Rival technology |
 | Peaceful | None | Never a problem |
-| Easy | Smaller, at least 5 days apart | Never ahead of you |
+| Easy | Under half the usual size, at least 8 days apart | Never ahead of your own age |
 | Normal | The intended size, 3.5 days apart or more | Can get one age ahead |
 | Hard | Bigger, as close as 2.5 days apart | Can get two ages ahead |
+**Peaceful and Easy are gentler all round:**
+- Colonists take half the damage and lose blood half as fast.
+- Hunger, tiredness and cold build up 20% slower, and illness gets worse 30% slower.
+- Everyone's mood sits 8 points higher.
+- You start with extra wood, food and bandages. See [[Getting started]].
+- Hungry predators on the map leave people alone.
+**Easy goes further for raids:**
+- You get twice the warning before raiders arrive.
+- Raiders have a quarter less health and fighting skill. About half carry weapons from the age before, and many leave their armor at home.
+- Starving animals don't attack before day 12, and never more than two at once.
 ## Seeing them coming
 Raiders are usually spotted a couple of hours out. Buy more time with a [[Watchtower]], the [[tech:Spyglass]], a [[Radio Tower]] (6 hours), a [[Radar Dish]] (3 more) and a spy satellite (12 more).
 Big raids arrive in waves. A raid that loses most of its people breaks and runs.
@@ -290,6 +310,7 @@ Animals graze on grass. In winter there isn't any, so keep a [[Feeding Trough]] 
 - A [[Wooden Bridge]] is cheap but burns. A [[Stone Bridge]] lasts. Mud fords work, slowly.
 - Fields near water shrug off drought, but the row right on the bank can flood in spring.
 ## On the coast
+!biome_coast|The sea along the east edge of a Coast map
 A [[Coast]] map has the sea along its east edge. From the Pre-modern Age:
 - A [[Dock]] brings merchant ships with bigger stocks.
 - A [[Shipyard]] builds your own sloop, which carries caravans over water.
@@ -317,6 +338,7 @@ Varn becomes an empire in the Industrial Age and splits into two rival blocs in 
 From about day 12, outlaws may camp nearby and raid you every week or so. Send a caravan of fighters to wipe a camp out and take back the loot. Leave it too long and it grows into a walled fort.
 `},
 {id:'railways',g:'The world',n:'Railways',art:['misc','locomotive'],d:'Stations, wagons and one very stubborn train.',b:`
+!age_industrial|A steam train pulling into an Industrial Age town
 Lay [[Rail Track]], then build at least two [[Railway Station|stations]] beside it. Set one to load and another to unload.
 - Order a locomotive at a station: 60 steel and 20 machine parts, ready in 2 days. It burns 2 coal a trip.
 - Add up to 4 wagons for 20 wood and 10 steel each. A wagon carries 150 items.
@@ -325,6 +347,7 @@ Lay [[Rail Track]], then build at least two [[Railway Station|stations]] beside 
 Outlaws may rob a loaded train. And keep people off the line: the train whistles, then shoves.
 `},
 {id:'nuclear',g:'Late game',n:'Oil, uranium and the bomb',art:['building','nuclear_reactor'],d:'Reactors that leak, and a weapon nobody forgives.',b:`
+!age_nuclear|A Nuclear Age colony with a reactor, cooling towers and oil derricks
 ## Oil
 [[tech:Oil Drilling]] shows seeps on your map. Put an [[Oil Derrick]] on one, and a [[Refinery]] on the same grid turns the crude into fuel oil and plastic by itself.
 ## Reactors
@@ -338,6 +361,7 @@ One atomic bomb wipes an enemy settlement off the world map. Getting there takes
 The price is steep. Everyone else drops 60 goodwill with you, traders charge more, and the target area is poisoned for 60 days. For a month, nobody dares to raid you.
 `},
 {id:'space',g:'Late game',n:'Satellites and the moon',art:['misc','rocket'],d:'Four satellites, a space race and one small step.',b:`
+!age_space|A moon rocket lifting off
 ## Launching a satellite
 You need a [[Satellite Assembly Bay]], a [[Rocket Assembly Building]], a [[Launch Pad]] and a powered [[Mission Control]]. A light rocket takes 30 aluminium, 40 rocket fuel, 20 steel plate, 6 circuit boards and 3 days. About one launch in ten fails.
 | Satellite | What it does |
@@ -368,6 +392,7 @@ A powered [[Market Terminal]] buys and sells with the whole world, delivered by 
 [[Helix Dynamics]] arrives with the Digital Age. It's peaceful, rich, and its security is better armed than any army. You can trade with it, fight it or buy it. See [[The four victories]].
 `},
 {id:'colony-ship',g:'Late game',n:'The colony ship',art:['misc','ship'],d:'All five stages, with the full shopping list.',b:`
+!age_digital|The finished colony ship launching from its dock
 The ship is built at the [[Ship Dock|ship dock]] in five stages, with 200 power while work goes on. Two builders on normal shifts finish a stage in about the time shown.
 | Stage | Materials | Days |
 | Hull frame | 300 titanium, 200 steel plate | 6 |
